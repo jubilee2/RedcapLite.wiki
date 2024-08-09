@@ -14,8 +14,14 @@ Install from source: Alternatively, you can install RedCapLite from source by cl
 pip install .
 ```
 
-## Setup and configuration guide
-
-
 ## Example usage and tutorials
 
+Here are some examples and tutorials to help you get started with RedCapLite:
+
+Exporting data: To export data to a REDCap database, use the redcaplite.export_data() function:
+```
+import redcaplite
+
+redcap_db = redcaplite.RedcapClient('https://redcap.example.com/api/', 'your_token')
+redcap_db.export_records()
+```
